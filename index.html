@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TubeTuner — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f0f0f;
+      color: #e8e8e8;
+      line-height: 1.7;
+      padding: 0;
+    }
+    header {
+      background: #0f0f0f;
+      border-bottom: 1px solid #222;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo {
+      background: #ff0000;
+      color: white;
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; font-weight: bold;
+    }
+    header h1 { font-size: 20px; color: #fff; }
+    header span { font-size: 13px; color: #888; margin-left: 4px; }
+    .container {
+      max-width: 740px;
+      margin: 60px auto;
+      padding: 0 24px 80px;
+    }
+    .badge {
+      display: inline-block;
+      background: #ff0000;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+    h2 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+    }
+    .card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ff4444;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 12px;
+    }
+    .card p {
+      font-size: 14.5px;
+      color: #bbb;
+    }
+    .highlight-box {
+      background: #0d1f0d;
+      border: 1px solid #1a3d1a;
+      border-left: 3px solid #2ba640;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      font-size: 14.5px;
+      color: #90d490;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      padding: 6px 0;
+      font-size: 14.5px;
+      color: #bbb;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    ul li::before {
+      content: "✦";
+      color: #ff4444;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    footer {
+      text-align: center;
+      padding: 32px;
+      border-top: 1px solid #1e1e1e;
+      font-size: 12px;
+      color: #555;
+    }
+    footer a { color: #ff4444; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">▶</div>
+  <div>
+    <h1>TubeTuner <span>— Chrome Extension</span></h1>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="badge">Privacy Policy</div>
+  <h2>We collect nothing.</h2>
+  <p class="updated">Last updated: June 2026</p>
+
+  <div class="highlight-box">
+    ✅ &nbsp;TubeTuner does <strong>not</strong> collect, transmit, or store any personal data on any server. Everything stays in your browser.
+  </div>
+
+  <div class="card">
+    <h3>What TubeTuner Does</h3>
+    <p>TubeTuner is a Chrome extension that filters YouTube video cards based on keywords you define, highlights content matching your interests, and lets you set a daily watch time limit. It runs entirely within your browser on youtube.com.</p>
+  </div>
+
+  <div class="card">
+    <h3>Data Collection</h3>
+    <p>TubeTuner collects <strong style="color:#fff;">zero personal data</strong>. The extension has no backend server and makes no outbound network requests. Your preferences are never uploaded anywhere.</p>
+  </div>
+
+  <div class="card">
+    <h3>Local Storage Only</h3>
+    <p>Your settings — keyword lists, selected categories, channel names, and daily limit preferences — are stored locally in your browser using Chrome's built-in <code style="background:#2a2a2a;padding:2px 6px;border-radius:4px;color:#ff9999;">chrome.storage.sync</code> API. This data may sync across your own Chrome profile via Google's infrastructure, which is governed by <a href="https://policies.google.com/privacy" target="_blank" style="color:#ff4444;">Google's Privacy Policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h3>Permissions Used</h3>
+    <ul>
+      <li><strong style="color:#fff;">storage</strong> — saves your keyword and settings preferences locally in your browser</li>
+      <li><strong style="color:#fff;">tabs</strong> — detects YouTube page navigations to reset the per-session hidden video counter only</li>
+      <li><strong style="color:#fff;">host permission (youtube.com)</strong> — allows the content script to read video titles on YouTube and apply your filters</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Third Parties</h3>
+    <p>TubeTuner shares no data with any third party. There is no analytics, no tracking pixels, no advertising network, and no remote logging of any kind built into this extension.</p>
+  </div>
+
+  <div class="card">
+    <h3>Children's Privacy</h3>
+    <p>TubeTuner does not knowingly collect any information from anyone, including children under the age of 13.</p>
+  </div>
+
+  <div class="card">
+    <h3>Changes to This Policy</h3>
+    <p>If this policy is ever updated, the "Last updated" date above will change. Continued use of the extension after any changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <div class="card">
+    <h3>Contact</h3>
+    <p>Questions? Reach out via <a href="https://www.facebook.com/abdullah.iqbal.94918/" target="_blank" style="color:#ff4444;">Abdullah Digital on Facebook</a>.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>Made with ♥ by <a href="https://www.facebook.com/abdullah.iqbal.94918/" target="_blank">Abdullah Digital</a> &nbsp;·&nbsp; TubeTuner Chrome Extension &nbsp;·&nbsp; <a href="https://chromewebstore.google.com" target="_blank">Chrome Web Store</a></p>
+</footer>
+
+</body>
+</html>
